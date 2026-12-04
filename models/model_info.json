@@ -1,9 +1,14 @@
 {
   "train_matches": 4000,
   "test_matches": 1000,
-  "accuracy": 0.5855,
-  "log_loss": 0.6731904104385616,
-  "roc_auc": 0.623695,
+  "accuracy": 0.589,
+  "log_loss": 0.6715217816316106,
+  "roc_auc": 0.628888,
+  "baseline_metrics_on_same_test": {
+    "accuracy": 0.5855,
+    "log_loss": 0.6731904104385616,
+    "roc_auc": 0.623695
+  },
   "hero_ids": [
     1,
     2,
@@ -134,5 +139,13 @@
     155
   ],
   "positive_class": "radiant_win",
-  "model": "RandomForestClassifier"
+  "model": "RandomForestClassifier",
+  "feature_version": 2,
+  "features": [
+    "hero_one_hot",
+    "ally_pair_synergy",
+    "directed_counterpick"
+  ],
+  "pair_statistics_source": "training_matches_only",
+  "training_pair_features": "5-fold cross-fitted"
 }

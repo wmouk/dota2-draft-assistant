@@ -1,0 +1,32 @@
+{
+    "dataset": "data\\matches_all_pick_ranked.csv",
+    "game_mode": 22,
+    "lobby_type": 7,
+    "total_valid_matches": 5000,
+    "train_matches": 4000,
+    "test_matches": 1000,
+    "hero_count": 127,
+    "split_method": "chronological 80/20 split using start_time, or match_id if start_time is unavailable",
+    "baseline_metrics": {
+        "accuracy": 0.539,
+        "log_loss": 0.6883840431504272,
+        "roc_auc": 0.5534004409469093
+    },
+    "improved_metrics": {
+        "accuracy": 0.537,
+        "log_loss": 0.6868615713144447,
+        "roc_auc": 0.5666087320362413
+    },
+    "improvement": {
+        "accuracy_delta": -0.0020000000000000018,
+        "log_loss_delta": -0.0015224718359825307,
+        "roc_auc_delta": 0.01320829108933197
+    },
+    "feature_version": 2,
+    "notes": [
+        "Both models use exactly the same temporal train/test split.",
+        "Improved training pair statistics are cross-fitted to reduce target leakage.",
+        "Test pair statistics are computed from training matches only.",
+        "Predicted probabilities are statistical estimates, not causal guarantees."
+    ]
+}
