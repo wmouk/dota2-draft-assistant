@@ -15,3 +15,13 @@ __pycache__/
 # OS
 .DS_Store
 Thumbs.db
+
+# Personal user data
+data/users/
+data/profiles/
+data/personal_*
+
+# Local datasets and processing files
+data/match_players*.csv
+data/match_details_status*.csv
+data/hero_names.json
