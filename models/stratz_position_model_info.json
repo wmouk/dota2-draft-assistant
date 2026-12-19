@@ -1,0 +1,45 @@
+{
+    "dataset": "data\\users\\324095662\\stratz_v2\\match_players.csv",
+    "model": "models\\stratz_position_model.joblib",
+    "train_matches": 2061,
+    "test_matches": 516,
+    "training_examples": 41220,
+    "testing_examples": 5160,
+    "hero_count": 127,
+    "feature_count": 389,
+    "metrics": {
+        "accuracy": 0.541860465116279,
+        "log_loss": 0.6884996481134641,
+        "roc_auc": 0.5672940328105283
+    },
+    "coverage": {
+        "POSITION_1": {
+            "heroes_seen": 121,
+            "eligible_heroes": 80
+        },
+        "POSITION_2": {
+            "heroes_seen": 121,
+            "eligible_heroes": 91
+        },
+        "POSITION_3": {
+            "heroes_seen": 119,
+            "eligible_heroes": 111
+        },
+        "POSITION_4": {
+            "heroes_seen": 125,
+            "eligible_heroes": 115
+        },
+        "POSITION_5": {
+            "heroes_seen": 124,
+            "eligible_heroes": 100
+        }
+    },
+    "notes": [
+        "Train/test split is performed by match ID.",
+        "No match appears in both train and test.",
+        "Training includes randomly masked draft contexts.",
+        "Test metrics use complete draft contexts.",
+        "Position-specific hero eligibility is enforced separately.",
+        "Predicted probabilities are estimates, not guarantees."
+    ]
+}
